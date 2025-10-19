@@ -1,0 +1,1 @@
+web: uvicorn file_panel:app --host 0.0.0.0 --port $PORT
